@@ -99,3 +99,9 @@ fun HomePreview() {
 fun GamePreview() {
     TypingGameTheme { TypingGameApp(startDestination = Screen.Game) }
 }
+
+@Preview(name = "Result", showBackground = true, showSystemUi = true)
+@Composable
+fun ResultPreview() {
+    TypingGameTheme { TypingGameApp(startDestination = Screen.Result) }
+}
