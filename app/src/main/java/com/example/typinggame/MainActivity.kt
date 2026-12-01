@@ -19,7 +19,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.typinggame.ui.theme.TypingGameTheme
 
-enum class Screen { Home, Game }
+enum class Screen { Home, Game, Result }
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -50,6 +50,9 @@ fun TypingGameApp(
             composable(Screen.Game.name) {
                 GameScreen()
             }
+            composable(Screen.Result.name) {
+                ResultScreen()
+            }
         }
     }
 }
@@ -73,6 +76,14 @@ fun HomeScreen(onStart: () -> Unit, modifier: Modifier = Modifier) {
 fun GameScreen(modifier: Modifier = Modifier) {
     Text(
         text = "Game",
+        modifier = modifier
+    )
+}
+
+@Composable
+fun ResultScreen(modifier: Modifier = Modifier) {
+    Text(
+        text = "Result",
         modifier = modifier
     )
 }
